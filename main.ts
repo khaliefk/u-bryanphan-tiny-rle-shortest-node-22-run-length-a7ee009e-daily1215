@@ -1,0 +1,2 @@
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+const n=readdirSync('/input')[0];writeFileSync('/output/'+n.replace(/..$/,'out'), readFileSync('/input/'+n,'utf8').replace(/.+\n/,'').replace(/(.)\1*/g,a=>a.length+a[0]))
